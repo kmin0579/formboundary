@@ -30,11 +30,15 @@ Locally saved information remains in the Chrome profile until the user deletes t
 
 If a user contacts the developer by email or WeChat, that communication is handled by the selected communication provider and is not automatically collected by the extension. Users should not send passwords, private keys, full activation codes, or confidential production-form data.
 
-## 8. Changes to this policy
+## 8. Chrome Web Store User Data Policy
+
+FormBoundary's use of information received from Chrome APIs complies with the Chrome Web Store User Data Policy, including its Limited Use requirements. Information handled by the extension is used only to provide or improve its single user-facing purpose. It is not transferred to third parties, used for advertising, used to determine creditworthiness, or made available for human review by the developer.
+
+## 9. Changes to this policy
 
 This policy will be updated if the extension's data practices change. The effective date at the top of this document indicates the latest revision.
 
-## 9. Contact
+## 10. Contact
 
 - Email: **wkm534470831@gmail.com**
 - WeChat: **kmin_w**
