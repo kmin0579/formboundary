@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FormBoundary support and product limitations.">
+  <title>Support · FormBoundary</title>
+  <style>
+    :root{color-scheme:light;--navy:#071d3a;--teal:#177e89;--ink:#172b38;--muted:#5b6f78;--line:#d8e3e7;--paper:#fff;--bg:#f2f6f7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}header{background:var(--navy);color:#fff}.wrap,main,footer{width:min(880px,calc(100% - 32px));margin:auto}.wrap{padding:34px 0 30px}h1{margin:0;font-size:clamp(30px,6vw,42px)}header p{margin:6px 0;color:#c7e0e5}nav{margin-top:16px}nav a{color:#fff;font-weight:650}main{padding:32px 0 48px}.card{margin-bottom:20px;padding:24px clamp(20px,5vw,34px);background:var(--paper);border:1px solid var(--line);border-radius:16px}h2{margin:0 0 10px;color:var(--navy)}p,ul{margin:8px 0 14px}ul{padding-left:22px}a{color:#086f7b}.meta,footer{color:var(--muted);font-size:14px}code{padding:2px 5px;background:#eaf1f3;border-radius:5px}footer{padding:0 0 42px}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><h1>Support</h1><p>FormBoundary 支持与限制</p><nav><a href="privacy.html">Privacy Policy / 隐私政策</a></nav></div></header>
+  <main>
+    <section class="card">
+      <h2>Contact / 联系方式</h2>
+      <p>Email: <a href="mailto:wkm534470831@gmail.com">wkm534470831@gmail.com</a><br>WeChat / 微信：<code>kmin_w</code></p>
+      <p>Use these channels for compatibility reports, Pro activation-code requests, renewal, or device re-signing. Pro activation is handled manually; the extension contains no payment page.</p>
+      <p lang="zh-CN">兼容问题、Pro 激活码、续期或换机重签，请通过以上邮箱或微信联系。Pro 采用人工处理，扩展内没有支付页面。</p>
+    </section>
+    <section class="card">
+      <h2>Before reporting a problem / 反馈问题前</h2>
+      <ul><li>Include the FormBoundary and Chrome versions.</li><li>Describe the page type, field type, expected result, actual result, and reproduction steps.</li><li>When possible, provide a public minimal page. Do not send confidential production data.</li><li>For activation help, provide the Activation ID privately. Never post a full activation code, password, token, or private key publicly.</li></ul>
+      <p lang="zh-CN">请提供 FormBoundary/Chrome 版本、页面与字段类型、预期、实际结果和复现步骤。尽量提供可公开的最小复现页面，不要发送机密生产数据。激活问题可私下提供 Activation ID，但不要公开完整激活码、密码、Token 或私钥。</p>
+    </section>
+    <section class="card">
+      <h2>Supported scope / 支持范围</h2>
+      <p>FormBoundary supports visible native <code>input</code>, <code>textarea</code>, and <code>select</code> fields, plus verified React scenarios that still use native inputs. It compares public HTML constraints with the client-side browser validity exposed after <code>input/change/blur</code>.</p>
+      <p lang="zh-CN">当前支持可见原生 <code>input</code>、<code>textarea</code>、<code>select</code>，以及仍使用原生输入框的已验证 React 场景。扩展比较公开 HTML 约束与 <code>input/change/blur</code> 后浏览器暴露的客户端 validity。</p>
+    </section>
+    <section class="card">
+      <h2>Known limitations / 已知限制</h2>
+      <ul><li>No automatic form submission.</li><li>No validation that runs only in a Submit handler.</li><li>No server/API or hidden business-rule testing.</li><li>No guarantee for custom components, Shadow DOM, iframes, or multi-step flows.</li><li>A visual error message cannot be judged reliably unless the page also updates browser field validity.</li><li>No SQL injection, XSS, CAPTCHA-bypass, or other offensive payload library.</li></ul>
+      <p lang="zh-CN">不自动提交；不测试仅在 Submit 时执行的校验；不测试服务端/API 或隐藏业务规则；不保证兼容自定义组件、Shadow DOM、iframe 和多步骤流程；如果页面只显示错误文字而不更新字段 validity，扩展无法可靠判断；不提供攻击性 payload。</p>
+    </section>
+    <section class="card">
+      <h2>Delete local data / 删除本地数据</h2>
+      <p>Delete reports or remove the local license in the extension. Removing FormBoundary from Chrome clears extension-controlled local storage. Exported JSON/CSV files must be deleted by the user from their computer.</p>
+      <p lang="zh-CN">可在扩展中删除报告或移除本地许可证。卸载 FormBoundary 会清除扩展控制的本地存储；已导出的 JSON/CSV 文件需要用户自行从电脑删除。</p>
+    </section>
+  </main>
+  <footer><a href="privacy.html">Privacy Policy / 隐私政策</a></footer>
+</body>
+</html>
